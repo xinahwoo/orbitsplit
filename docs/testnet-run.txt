@@ -1,0 +1,18 @@
+Creating + funding testnet accounts via Friendbot...
+  Alice: GCQHKVE53FNY3A3NAGWNCAYGICDAHZQWY6EQWTUOO5N57Y5VQWKBH7SR  balance=10000.0000000 XLM
+  Bob: GDGW2NOZKZTE7BPGT6WAFNVGVB55FZT5GTHX4MCP2MYBWITU5GMCICJR  balance=10000.0000000 XLM
+  Carol: GBMQ7VW6TLKI344ASA4LYFCROURQFY7N2QDGRUWQPOZNBOP6A7JEG4LF  balance=10000.0000000 XLM
+
+Net balances (XLM, + = receives): {'Alice': '44.0000000', 'Bob': '-10.0000000', 'Carol': '-34.0000000'}
+Settlement plan: [('Carol', 'Alice', '34.0000000'), ('Bob', 'Alice', '10.0000000')]
+
+Settling on Stellar testnet...
+  Carol -> Alice 34.0000000 XLM  tx=04765a341a5a87ea4e1e1e2cd3ba3fb5a9beef6c26736dff937cc124deac3569
+    https://stellar.expert/explorer/testnet/tx/04765a341a5a87ea4e1e1e2cd3ba3fb5a9beef6c26736dff937cc124deac3569
+  Bob -> Alice 10.0000000 XLM  tx=79f309f841a2ed085a406d6aa14875a7329033742fc9da0c742eea1272f1ea8f
+    https://stellar.expert/explorer/testnet/tx/79f309f841a2ed085a406d6aa14875a7329033742fc9da0c742eea1272f1ea8f
+
+Final balances:
+  Alice: 10044.0000000 XLM
+  Bob: 9989.9999900 XLM
+  Carol: 9965.9999900 XLM
